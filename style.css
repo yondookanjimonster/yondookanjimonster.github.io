@@ -1,0 +1,9 @@
+body{margin:0;background:#0d0d14;color:#e8e8f0;font:17px/1.65 "Segoe UI",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 22px 64px}
+h1{font-size:34px;margin:0 0 6px;background:linear-gradient(90deg,#4ff0ff,#ff4fd8,#ffd166);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:22px;margin:34px 0 8px;color:#ffd166}
+a{color:#4ff0ff}
+.sub{color:#9a9ab0;margin:0 0 26px}
+.card{background:#171726;border:1px solid #2a2a40;border-radius:14px;padding:18px 22px;margin:18px 0}
+ul{padding-left:22px}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid #2a2a40;color:#9a9ab0;font-size:15px}
